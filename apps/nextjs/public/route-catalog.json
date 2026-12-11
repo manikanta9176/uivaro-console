@@ -132,6 +132,11 @@
       "path": "/settings",
       "title": "Settings",
       "group": "business"
+    },
+    {
+      "path": "/components",
+      "title": "Component reference",
+      "group": "public"
     }
   ]
 }
