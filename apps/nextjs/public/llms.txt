@@ -1,0 +1,12 @@
+# Console
+
+> Console is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+
+Mode: public demo; no real account or infrastructure operations
+
+- [Documentation](https://react-vite-sigma-ecru.vercel.app/docs)
+- [Route catalog](https://react-vite-sigma-ecru.vercel.app/route-catalog.json)
+- [Privacy](https://react-vite-sigma-ecru.vercel.app/legal/privacy)
+- [Source](https://github.com/manikanta9176/uivaro-console)
+
+Start with AGENTS.md and template.manifest.json. Never place credentials in public configuration.
