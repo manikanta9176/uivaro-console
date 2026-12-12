@@ -1,4 +1,5 @@
 "use client";
+import { Choice } from "./components/ui/Choice";
 import { routeHref } from "./shared";
 import { useState } from "react";
 import { Shell, Icon, Dialog, useRoute, useSaved, Tag, motion, useReducedMotion } from "./shared";
@@ -210,14 +211,14 @@ export default function Console() {
                       <h2>Revenue over time</h2>
                       <p>Good things are adding up.</p>
                     </div>
-                    <select
+                    <Choice
                       aria-label="Reporting period"
                       value={period}
-                      onChange={(e) => setPeriod(e.target.value)}
+                      onValueChange={(value) => setPeriod(value)}
                     >
                       <option>Last 30 days</option>
                       <option>Last 7 days</option>
-                    </select>
+                    </Choice>
                   </div>
                   <div className="cn-revenue">
                     <strong>
@@ -353,15 +354,15 @@ export default function Console() {
                     placeholder="Search customers…"
                   />
                 </label>
-                <select
+                <Choice
                   aria-label="Filter by customer status"
                   value={filter}
-                  onChange={(e) => setFilter(e.target.value)}
+                  onValueChange={(value) => setFilter(value)}
                 >
                   {["All", "Active", "Trial", "Paused"].map((x) => (
                     <option key={x}>{x}</option>
                   ))}
-                </select>
+                </Choice>
               </div>
               <div className="cn-table-scroll">
                 <table>

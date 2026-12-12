@@ -2,7 +2,7 @@
   "id": "console",
   "name": "Console",
   "tagline": "A clearer view of your business",
-  "description": "Console is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "description": "A calm analytics workspace with searchable customers, revenue visualisations, billing and local settings.",
   "url": "https://react-vite-sigma-ecru.vercel.app",
   "repository": "https://github.com/manikanta9176/uivaro-console",
   "supportUrl": "https://github.com/manikanta9176/uivaro-console/issues",
